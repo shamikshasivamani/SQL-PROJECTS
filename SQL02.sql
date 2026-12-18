@@ -43,6 +43,8 @@ select distinct deptname from deptdetails;
 select subjectname,marks from marks order by marks;
 select subjectname,marks from marks order by marks desc;
 alter table studentdetails add dept VARCHAR(50);
+insert  studentdetails 
+values("cse"),("ece"),("cse"),("aids"),("cse") as dept;
 
 
 
